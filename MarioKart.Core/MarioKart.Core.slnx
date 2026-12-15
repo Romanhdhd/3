@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="BusinessLogic/BusinessLogic.csproj" />
+  <Project Path="DataAccessLayer/DataAccessLayer.csproj" />
+  <Project Path="MarioKart.ConsoleApp/MarioKart.ConsoleApp.csproj" />
+  <Project Path="MarioKart.Core/MarioKart.Core.csproj" />
+  <Project Path="MarioKart.WinFormsAp/MarioKart.WinFormsAp.csproj" />
+</Solution>

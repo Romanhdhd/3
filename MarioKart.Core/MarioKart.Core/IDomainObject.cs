@@ -5,6 +5,9 @@ namespace MarioKart.Core
     /// </summary>
     public interface IDomainObject
     {
+        /// <summary>
+        /// Получает или задаёт уникальный идентификатор сущности.
+        /// </summary>
         int Id { get; set; }
     }
 }
